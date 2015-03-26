@@ -12,7 +12,10 @@
 
 ### newDataset
 #### 測試案例
-#### url: http://10.10.23.212/excelparser/?label=testUpload01
+#### url
+```code
+http://10.10.23.212/excelparser/?label=testUpload01
+```
 #### method: POST
 #### Input
 ```code
@@ -35,9 +38,10 @@
 
 ## LIST3
 #### 測試案例(1)
-#### url: http://10.10.23.212/dataset/
-#### url: http://10.10.23.212/dataset/?sql=SELECT * FROM testUserTable
-#### url: http://10.10.23.212/dataset/?sql=SELECT id, name FROM testUserTable
+#### url
+```code
+http://10.10.23.212/dataset/
+```
 #### method: GET
 #### Output
 ```code
@@ -55,14 +59,20 @@
 ```
 
 #### 測試案例(2)
-#### url: http://10.10.23.212/dataset/?sql=SELECT * FROM testUserTable
-#### url: http://10.10.23.212/dataset/?sql=SELECT id, name FROM testUserTable
+#### url
+```code
+http://10.10.23.212/dataset/?sql=SELECT * FROM testUserTable
+http://10.10.23.212/dataset/?sql=SELECT id, name FROM testUserTable
+```
 #### method: GET
 
 
 #### GET3
 #### 測試案例
-#### url: http://10.10.23.212/dataset/testUserTable
+#### url
+```code
+http://10.10.23.212/dataset/testUserTable
+```
 #### method: GET
 #### Output
  * success
@@ -87,7 +97,10 @@
 
 ### POST3
 #### 測試案例
-#### url: http://10.10.23.212/dataset/testUserTable
+#### url
+```code
+http://10.10.23.212/dataset/testUserTable
+```
 #### method: POST
 #### table中欄位的型態類型：
 |欄位型別|描述|
@@ -121,7 +134,10 @@
 
 ### PUT3
 #### 測試案例
-#### url: http://10.10.23.212/dataset/testUserTable
+#### url
+```code
+http://10.10.23.212/dataset/testUserTable
+```
 #### method: PUT
 #### Input
 ```code
@@ -146,7 +162,10 @@
 
 ## DELETE3
 #### 測試案例
-#### url: http://10.10.23.212/dataset/testUserTable
+#### url
+```code
+http://10.10.23.212/dataset/testUserTable
+```
 #### method: DELETE
 #### Output
  * success
@@ -161,8 +180,11 @@
 
 ## LIST4
 #### 測試案例
-#### url: http://10.10.23.212/dataset/testUserTable/?q=SELECT * FROM testUserTable
-#### url: http://10.10.23.212/dataset/testUserTable/?sql=SELECT id, name FROM testUserTable
+#### url
+```code
+http://10.10.23.212/dataset/testUserTable/?q=SELECT * FROM testUserTable
+http://10.10.23.212/dataset/testUserTable/?sql=SELECT id, name FROM testUserTable
+```
 #### method: GET
 #### Output
  * success
@@ -210,7 +232,10 @@
 
 ### GET4
 #### 測試案例
-#### url: http://10.10.23.212/dataset/testUserTable/3
+#### url
+```code
+http://10.10.23.212/dataset/testUserTable/3
+```
 #### method: GET
 #### Output
  * success
@@ -231,7 +256,10 @@
 
 ### POST4
 #### 測試案例
-#### url: http://10.10.23.212/dataset/testUserTable/
+#### url
+```code
+http://10.10.23.212/dataset/testUserTable/
+```
 #### method: POST
 #### Input
 ```code
@@ -256,7 +284,10 @@
 
 ### PUT4
 #### 測試案例(1)
-#### url: http://10.10.23.212/dataset/testUserTable/4
+#### url
+```code
+http://10.10.23.212/dataset/testUserTable/4
+```
 #### method: PUT
 #### Input
 ```code
@@ -279,7 +310,10 @@
 ```
 
 #### 測試案例(2)
-#### url: http://10.10.23.212/dataset/testUserTable/?q=UPDATE testUserTable SET name='李四端' WHERE id=2
+#### url
+```code
+http://10.10.23.212/dataset/testUserTable/?q=UPDATE testUserTable SET name='李四端' WHERE id=2
+```
 #### method: PUT
 #### Input
 ```code
@@ -295,7 +329,10 @@
 
 ## DELETE4
 #### 測試案例
-#### url: http://10.10.23.212/dataset/testUserTable/2
+#### url
+```code
+http://10.10.23.212/dataset/testUserTable/2
+```
 #### method: DELETE
 #### Output
  * success
