@@ -67,7 +67,7 @@ http://10.10.23.212/dataset/?sql=SELECT id, name FROM testUserTable
 #### method: GET
 
 
-#### GET3
+## GET3
 #### 測試案例
 #### url
 ```code
@@ -95,7 +95,7 @@ http://10.10.23.212/dataset/testUserTable
 ```
 
 
-### POST3
+## POST3
 #### 測試案例
 #### url
 ```code
@@ -132,7 +132,7 @@ http://10.10.23.212/dataset/testUserTable
 ```
 
 
-### PUT3
+## PUT3
 #### 測試案例
 #### url
 ```code
@@ -230,7 +230,7 @@ http://10.10.23.212/dataset/testUserTable/?sql=SELECT id, name FROM testUserTabl
 ```
 
 
-### GET4
+## GET4
 #### 測試案例
 #### url
 ```code
@@ -254,7 +254,7 @@ http://10.10.23.212/dataset/testUserTable/3
 ```
 
 
-### POST4
+## POST4
 #### 測試案例
 #### url
 ```code
@@ -282,7 +282,7 @@ http://10.10.23.212/dataset/testUserTable/
 ```
 
 
-### PUT4
+## PUT4
 #### 測試案例(1)
 #### url
 ```code
