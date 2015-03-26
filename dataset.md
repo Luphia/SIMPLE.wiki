@@ -7,7 +7,7 @@
 |路徑|/dataset/:table/:id|
 
 
-### 測試工具：Google Chrome 的應用程式『REST console』
+* 測試工具：Google Chrome 的應用程式『REST console』
 
 
 ## newDataset
