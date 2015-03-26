@@ -7,36 +7,39 @@
 |路徑|/dataset/:table/:id|
 
 
-## 測試工具：Google Chrome 的應用程式『REST console』
+### 測試工具：Google Chrome 的應用程式『REST console』
 
 
-## newDataset
-### 測試案例
-### url: http://10.10.23.212/excelparser/?label=testUpload01
-### method: POST
-### Output
+### newDataset
+#### 測試案例
+#### url: http://10.10.23.212/excelparser/?label=testUpload01
+#### method: POST
+#### Input
 ```code
-
+需上傳一個xlsx檔
 ```
 
-
-## FIND
-### 測試案例
-### url: http://10.10.23.212/dataset/?sql=SELECT * FROM testUserTable
-### method: GET
-### Output
+#### Output
 ```code
-
+{
+    "result": 1,
+    "message": "",
+    "data": [{
+        "label": "Data",
+        "path": "/dataset/lk7T0FRONx5V8Yjg/"
+    }]
+}
 ```
+
 
 
 ## LIST3
-### 測試案例
-### url: http://10.10.23.212/dataset/
-### url: http://10.10.23.212/dataset/?sql=xxxx
-### url: http://10.10.23.212/dataset/?XXX
-### method: GET
-### Output
+#### 測試案例(1)
+#### url: http://10.10.23.212/dataset/
+#### url: http://10.10.23.212/dataset/?sql=SELECT * FROM testUserTable
+#### url: http://10.10.23.212/dataset/?sql=SELECT id, name FROM testUserTable
+#### method: GET
+#### Output
 ```code
 {
     "result": 1,
@@ -51,12 +54,17 @@
 }
 ```
 
+#### 測試案例(2)
+#### url: http://10.10.23.212/dataset/?sql=SELECT * FROM testUserTable
+#### url: http://10.10.23.212/dataset/?sql=SELECT id, name FROM testUserTable
+#### method: GET
 
-## GET3
-### 測試案例
-### url: http://10.10.23.212/dataset/testUserTable
-### method: GET
-### Output
+
+#### GET3
+#### 測試案例
+#### url: http://10.10.23.212/dataset/testUserTable
+#### method: GET
+#### Output
  * success
 ```code
 {
@@ -77,11 +85,11 @@
 ```
 
 
-## POST3
-### 測試案例
-### url: http://10.10.23.212/dataset/testUserTable
-### method: POST
-### table中欄位的型態類型：
+### POST3
+#### 測試案例
+#### url: http://10.10.23.212/dataset/testUserTable
+#### method: POST
+#### table中欄位的型態類型：
 |欄位型別|描述|
 |---|---|
 |String|字串型態|
@@ -91,7 +99,7 @@
 |JSON|JSON格式|
 |Binary|二進位型態|
 |其他|如果輸入非上述所列之型別均一率當成『String』類型處理|
-### Input
+#### Input
 ```code
 {
 	"id": "Integer",
@@ -100,7 +108,7 @@
 }
 ```
 
-### Output
+#### Output
  * success
 ```code
 {
@@ -111,11 +119,11 @@
 ```
 
 
-## PUT3
-### 測試案例
-### url: http://10.10.23.212/dataset/testUserTable
-### method: PUT
-### Input
+### PUT3
+#### 測試案例
+#### url: http://10.10.23.212/dataset/testUserTable
+#### method: PUT
+#### Input
 ```code
 {
 	"id": "Number",
@@ -125,7 +133,7 @@
 }
 ```
 
-### Output
+#### Output
  * success
 ```code
 {
@@ -137,10 +145,10 @@
 
 
 ## DELETE3
-### 測試案例
-### url: http://10.10.23.212/dataset/testUserTable
-### method: DELETE
-### Output
+#### 測試案例
+#### url: http://10.10.23.212/dataset/testUserTable
+#### method: DELETE
+#### Output
  * success
 ```code
 {
@@ -152,11 +160,11 @@
 
 
 ## LIST4
-### 測試案例
-### url: http://10.10.23.212/dataset/testUserTable/?sql=SELECT * FROM testUserTable
-### url: http://10.10.23.212/dataset/testUserTable/?sql=SELECT id, name FROM testUserTable
-### method: GET
-### Output
+#### 測試案例
+#### url: http://10.10.23.212/dataset/testUserTable/?q=SELECT * FROM testUserTable
+#### url: http://10.10.23.212/dataset/testUserTable/?sql=SELECT id, name FROM testUserTable
+#### method: GET
+#### Output
  * success
 ```code
 {
@@ -200,11 +208,11 @@
 ```
 
 
-## GET4
-### 測試案例
-### url: http://10.10.23.212/dataset/testUserTable/3
-### method: GET
-### Output
+### GET4
+#### 測試案例
+#### url: http://10.10.23.212/dataset/testUserTable/3
+#### method: GET
+#### Output
  * success
 ```code
 {
@@ -221,11 +229,11 @@
 ```
 
 
-## POST4
-### 測試案例
-### url: http://10.10.23.212/dataset/testUserTable/
-### method: POST
-### Input
+### POST4
+#### 測試案例
+#### url: http://10.10.23.212/dataset/testUserTable/
+#### method: POST
+#### Input
 ```code
 {
 	"id": 1,
@@ -235,7 +243,7 @@
 }
 ```
 
-### Output
+#### Output
  * success
 ```code
 {
@@ -246,11 +254,11 @@
 ```
 
 
-## PUT4
-### 測試案例(1)
-### url: http://10.10.23.212/dataset/testUserTable/
-### method: PUT
-### Input
+### PUT4
+#### 測試案例(1)
+#### url: http://10.10.23.212/dataset/testUserTable/4
+#### method: PUT
+#### Input
 ```code
 {
 	"id": 1,
@@ -260,7 +268,7 @@
 }
 ```
 
-### Output
+#### Output
  * success
 ```code
 {
@@ -270,15 +278,15 @@
 }
 ```
 
-### 測試案例(2)
-### url: http://10.10.23.212/dataset/testUserTable/?sql=UPDATE testUserTable SET name='李四端' WHERE id=2
-### method: PUT
-### Input
+#### 測試案例(2)
+#### url: http://10.10.23.212/dataset/testUserTable/?q=UPDATE testUserTable SET name='李四端' WHERE id=2
+#### method: PUT
+#### Input
 ```code
 
 ```
 
-### Output
+#### Output
  * success
 ```code
 
@@ -286,10 +294,10 @@
 
 
 ## DELETE4
-### 測試案例
-### url: http://10.10.23.212/dataset/testUserTable/2
-### method: DELETE
-### Output
+#### 測試案例
+#### url: http://10.10.23.212/dataset/testUserTable/2
+#### method: DELETE
+#### Output
  * success
 ```code
 {
