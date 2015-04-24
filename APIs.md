@@ -1,4 +1,3 @@
-# SIMPLE
 * VM
 * VM.list
 * Account.list
