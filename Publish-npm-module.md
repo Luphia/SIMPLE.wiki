@@ -1,5 +1,5 @@
 # Basic package
-https://github.com/Luphia/SIMPLE/blob/PaaS/public/simple-module.zip
+https://github.com/Luphia/SIMPLE/blob/PaaS/public/simple-app.zip
 
 # npm setting
 ```shell
