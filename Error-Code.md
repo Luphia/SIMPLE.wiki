@@ -21,6 +21,7 @@
 * 30 - FS
 * 40 - Network
 * 80 - OAuth2
+* 91 - user data
 
 ## List ##
 * 00000 - unknown exception
@@ -43,7 +44,7 @@
 
 ---
 * 22001 - occupied email
-* 29101 - duplicate password
+* 29101 - duplicate user data
 
 ---
 * 39101 - register data not found
